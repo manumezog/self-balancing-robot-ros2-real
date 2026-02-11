@@ -7,21 +7,13 @@
 
 ## 🎬 Final Result
 
-![Final Balancing Video](galery/videl-final.mp4)
+|                     Success Snapshot                     |                         Balancing Action                          |
+| :------------------------------------------------------: | :---------------------------------------------------------------: |
+| <img src="galery/assembly-final-happy.jpeg" width="300"> | <video src="galery/videl-final.mp4" width="300" controls></video> |
 
 ---
 
-## 🛠️ Assembly Gallery
-
-### 🧩 Component Preparation
-
-Prepare the core components: Arduino, MPU6050, Motor Driver, and the initial chassis design.
-
-|                    Final Design                     |                   Components                    |
-| :-------------------------------------------------: | :---------------------------------------------: |
-| ![Final Assembly](galery/assembly-final-happy.jpeg) | ![Components](galery/assembly-components1.jpeg) |
-
-### 🏗️ Design Iterations
+## 🏗️ Design Iterations
 
 The project went through multiple iterations to overcome significant physical instabilities and hardware constraints. By **redistributing the robot's mass further from the pivot point**, I increased the **moment of inertia** around the center of gravity, which effectively slowed down the fall rate and gave the PID controller more time to react.
 
@@ -31,9 +23,19 @@ These iterations were critical due to several hardware challenges:
 - 🔋 **Power Limitations:** Limited discharge rate from the battery pack.
 - ⚙️ **Mechanical Slack:** Backlash and play in the wheel axes and motor couplings.
 
-|              Chassis Setup               |                     Design Iteration 1                      |                      Design Iteration 2                      |                     Design Iteration 3                      |
-| :--------------------------------------: | :---------------------------------------------------------: | :----------------------------------------------------------: | :---------------------------------------------------------: |
-| ![Chassis](galery/assembly-chassis.jpeg) | ![Iteration 1](galery/assembly-first-design-iteration.jpeg) | ![Iteration 2](galery/assembly-second-design-iteration.jpeg) | ![Iteration 3](galery/assembly-third-design-iteration.jpeg) |
+|                         Iteration 1                         |                         Iteration 2                          |                         Iteration 3                         |
+| :---------------------------------------------------------: | :----------------------------------------------------------: | :---------------------------------------------------------: |
+| ![Iteration 1](galery/assembly-first-design-iteration.jpeg) | ![Iteration 2](galery/assembly-second-design-iteration.jpeg) | ![Iteration 3](galery/assembly-third-design-iteration.jpeg) |
+
+---
+
+## 🧩 Chassis & Components
+
+Preparation of the core components and structural frame.
+
+|              Chassis Setup               |               Electronics Layout 1                |               Electronics Layout 2                |
+| :--------------------------------------: | :-----------------------------------------------: | :-----------------------------------------------: |
+| ![Chassis](galery/assembly-chassis.jpeg) | ![Components 1](galery/assembly-components1.jpeg) | ![Components 2](galery/assembly-components2.jpeg) |
 
 ---
 
