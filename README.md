@@ -7,9 +7,9 @@
 
 ## 🎬 Final Result
 
-|                     Success Snapshot                     |                         Balancing Action                          |
-| :------------------------------------------------------: | :---------------------------------------------------------------: |
-| <img src="galery/assembly-final-happy.jpeg" width="300"> | <video src="galery/videl-final.mp4" width="300" controls></video> |
+|                     Success Snapshot                     |                Balancing Action                |
+| :------------------------------------------------------: | :--------------------------------------------: |
+| <img src="galery/assembly-final-happy.jpeg" width="300"> | <img src="galery/video-final.gif" width="300"> |
 
 ---
 
